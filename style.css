@@ -278,6 +278,19 @@ body.looking { overflow: hidden; }
 .look-notes li { border-left: 2px solid var(--gilt); padding-left: 1rem; margin-bottom: 1.3rem; }
 .look-notes strong { display: block; font-family: var(--display); font-weight: 500; font-size: 1.2rem; color: var(--gilt); }
 
+/* ---------- lenticular print ---------- */
+.lenti { position: relative; z-index: 2; background: var(--deep); border-top: 1px solid rgba(226, 178, 76, 0.5); padding: 7rem 6vw 5rem; }
+.lenti-inner { max-width: 82rem; margin: 0 auto; display: grid; grid-template-columns: 24rem 1fr; gap: 4rem; align-items: center; }
+.lenti fieldset { border: 0; padding: 0; margin: 1.6rem 0 0; }
+.lenti legend { padding: 0; color: var(--muted); font-size: 0.95rem; margin-bottom: 0.5rem; }
+.lenti fieldset label { display: block; padding: 0.3rem 0; cursor: pointer; }
+.lenti fieldset span { color: var(--muted); font-family: var(--display); font-style: italic; margin-left: 0.4rem; }
+.lenti input[type="radio"] { accent-color: var(--gilt); margin-right: 0.5rem; }
+.lenti-print { margin: 0; }
+#lenti { display: block; width: 100%; height: min(72vh, 44rem); cursor: ew-resize; touch-action: pan-y; }
+.lenti figcaption { text-align: center; min-height: 3.4em; color: var(--muted); font-size: 0.95rem; max-width: 40rem; margin: 0.5rem auto 0; }
+.lenti figcaption strong { display: block; font-family: var(--display); font-weight: 500; font-size: 1.4rem; color: var(--gilt); }
+
 /* ---------- banner maker ---------- */
 .maker { position: relative; z-index: 2; background: var(--deep); border-top: 1px solid rgba(226, 178, 76, 0.5); padding: 7rem 6vw 6rem; }
 .maker-inner { max-width: 82rem; margin: 0 auto; display: grid; grid-template-columns: 21rem 1fr; gap: 4rem; align-items: center; }
@@ -303,6 +316,9 @@ body.looking { overflow: hidden; }
   .look-notes { width: 100%; padding-top: 0; }
   .look-close { margin-bottom: 0.8rem; }
   .maker-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .lenti-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .lenti { padding-top: 4rem; }
+  #lenti { height: 60vh; }
   .maker { padding-top: 4rem; }
   body { font-size: 0.98rem; }
   .panel,
