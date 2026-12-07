@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrowed Greatness</title>
+<meta name="description" content="An interactive companion to a HIST 218 poster series on how rulers borrow authority, from Napoleon's throne to Pakistan's billboards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<button id="sound" type="button" aria-pressed="false">Play the music</button>
+
+<main>
+  <section class="station hero" data-side="left">
+    <div class="panel">
+      <div class="text">
+        <h1>Borrowed<br>Greatness</h1>
+        <p class="lede">From Napoleon's throne to Pakistan's billboards, rulers rarely ask to be trusted on their own. This is a small machine for watching how they borrow.</p>
+        <p class="byline">An interactive companion to four posters by Baqir Hassan and Momin Fahed Khan, made for HIST 218.</p>
+        <p class="try">Move your pointer. The halo is not attached to him.</p>
+        <p class="hint">Scroll to begin</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="station chapter" data-side="left">
+    <div class="panel">
+      <div class="text">
+        <p class="urdu" lang="ur" dir="rtl">وراثت</p>
+        <h2>Transference</h2>
+        <p class="pair">David, <em>Napoleon Crossing the Alps</em>, beside a 2024 Lahore billboard of Nawaz Sharif and Maryam Nawaz</p>
+        <p>On the rocks under Napoleon's horse, David carved three names: Bonaparte, Hannibal, Karolus Magnus. The painting introduces its hero by naming who came before him. A billboard does the same with faces, the predecessor large and the successor close by.</p>
+        <p class="see">Keep scrolling and the glow travels down the mountain, from the oldest figure to the newest. The one in front never makes any light. It only receives it.</p>
+        <p class="limit">Napoleon chose distant heroes. Nawaz Sharif and Maryam Nawaz are father and daughter. The device is related; the relationship is not.</p>
+        <label class="carve">The last rock is blank. Carve any name into it.
+          <input id="carve" type="text" maxlength="14" placeholder="A name" autocomplete="off" spellcheck="false">
+        </label>
+      </div>
+      <button class="frame" type="button" data-art="napoleon">
+        <img src="art/napoleon.jpg" alt="David's Napoleon Crossing the Alps">
+        <span>Look closer</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="station chapter" data-side="right">
+    <div class="panel">
+      <div class="text">
+        <p class="urdu" lang="ur" dir="rtl">امانت</p>
+        <h2>Guardianship</h2>
+        <p class="pair">The <em>Augustus of Primaporta</em> beside the cover of the 2018 PML-N manifesto</p>
+        <p>Augustus presented his rule as restoring the Republic, not replacing it. A manifesto that sets today's leaders beside the founder makes a similar promise: we are only looking after what he began.</p>
+        <p class="see">Move your pointer to walk around the ring. The flame in the middle is the founder's vision. As the guardians close ranks to protect it, they also come to stand between you and it. By the end, the only light you get is what passes between them.</p>
+        <p class="limit">A claim to guard a vision is not proof of keeping it. The image shows the claim, nothing more.</p>
+      </div>
+      <button class="frame" type="button" data-art="augustus">
+        <img src="art/augustus.jpg" alt="The Augustus of Primaporta">
+        <span>Look closer</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="station chapter" data-side="left">
+    <div class="panel">
+      <div class="text">
+        <p class="urdu" lang="ur" dir="rtl">شہادت</p>
+        <h2>Martyrdom</h2>
+        <p class="pair">David's 1793 sketch of Marie Antoinette and Cortot's later sculpture, beside PPP imagery of Benazir Bhutto</p>
+        <p>David drew Marie Antoinette on her way to the guillotine, and the drawing is hostile. Only later, in works like Cortot's sculpture in the Chapelle Expiatoire, was her death recast as sacrifice. A death can become lasting authority for those who come after.</p>
+        <p class="see">Keep scrolling and the figure comes apart. Nothing is lost. Every grain rises and settles as a halo over the people left standing, and they begin to glow. The plinth is empty; the light is not.</p>
+        <p class="limit">Marie Antoinette and Benazir Bhutto belong to different political histories. What they share is what later images did with a death.</p>
+      </div>
+      <button class="frame" type="button" data-art="antoinette">
+        <img src="art/antoinette.jpg" alt="David's sketch of Marie Antoinette">
+        <span>Look closer</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="station chapter" data-side="bottom">
+    <div class="panel">
+      <div class="text">
+        <p class="urdu" lang="ur" dir="rtl">اجتماع</p>
+        <h2>The communal tableau</h2>
+        <p class="pair">Leonardo, <em>The Last Supper</em>, beside the 1974 Islamic Summit photograph, Lahore</p>
+        <p>Leonardo runs every line of the room to a point behind Christ's head. The summit photograph also gathers leaders into one frame, but spreads attention among several of them.</p>
+        <p class="see">All thirteen figures here are identical. Move along the table: wherever the lines meet, that figure becomes the important one. The centre is drawn, not born.</p>
+        <p class="limit">We found no evidence that the photograph copies Leonardo. The resemblance is structural, and that is all we claim.</p>
+      </div>
+      <button class="frame" type="button" data-art="supper">
+        <img src="art/supper.jpg" alt="Leonardo's Last Supper">
+        <span>Look closer</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="station finale" data-side="left">
+    <div class="panel">
+      <div class="text">
+        <h2>Take the light away</h2>
+        <p>Every figure you have seen was cast from the same mould. Whatever greatness they had came from the light, and from where they were placed.</p>
+        <p>The sunburst does two things at once. It makes the figure grand, and it turns the figure into a silhouette, so you never quite see who is there.</p>
+        <button id="hold" type="button">Hold to take the light away</button>
+        <p class="closing">Images make arguments without stating them.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="maker">
+  <div class="maker-inner">
+    <div class="maker-controls">
+      <h2>Now borrow some yourself</h2>
+      <p>Type any name and choose whose greatness to stand in front of. The machine does the rest, the same way for everyone.</p>
+      <label class="carve">Name on the banner
+        <input id="banner-name" type="text" maxlength="16" placeholder="Your name" autocomplete="off" spellcheck="false">
+      </label>
+      <fieldset>
+        <legend>Borrow from</legend>
+        <label><input type="radio" name="device" value="transference" checked> A great predecessor <span>Transference</span></label>
+        <label><input type="radio" name="device" value="guardianship"> A founder <span>Guardianship</span></label>
+        <label><input type="radio" name="device" value="martyrdom"> A death <span>Martyrdom</span></label>
+        <label><input type="radio" name="device" value="tableau"> A gathering <span>Communal tableau</span></label>
+      </fieldset>
+      <button id="banner-save" type="button">Save banner as an image</button>
+    </div>
+    <canvas id="banner" width="1600" height="900" role="img" aria-label="A generated political banner: a plain statue with a halo stands in front of a famous artwork, beside the name you typed."></canvas>
+  </div>
+</section>
+
+<section class="legend">
+  <div class="legend-inner">
+    <h2>How to read this piece</h2>
+    <p class="legend-intro">Nothing here is decoration. Each visual choice stands for part of the argument in our posters.</p>
+    <dl>
+      <div><dt>The gold light</dt><dd>Greatness. No living figure in the piece produces it. It always arrives from someone else: a predecessor, a founder, a martyr, or the lines of the composition.</dd></div>
+      <div><dt>The identical figures</dt><dd>Every leader is the same plain statue. Any difference you notice between them was made by light and placement, which is how a banner works too.</dd></div>
+      <div><dt>The sunburst</dt><dd>The emblem of Louis XIV, the Sun King, set behind the head like a halo. It glorifies the figure and hides it in the same move.</dd></div>
+      <div><dt>Green and gold</dt><dd>The green of a Pakistani party banner and the gilt of a French picture frame. The two halves of our comparison share one palette.</dd></div>
+      <div><dt>The carved rocks</dt><dd>David's rocks, which name Hannibal and Charlemagne beneath Bonaparte. The blank fourth rock takes any name, because the device works for whoever uses it.</dd></div>
+      <div><dt>The closing ring</dt><dd>Guardians who protect a founder's flame also decide how much of it anyone else may see.</dd></div>
+      <div><dt>The rising dust</dt><dd>A death turned into a halo for the living. The person is gone from the plinth, and the authority is passed on.</dd></div>
+      <div><dt>The converging lines</dt><dd>Leonardo's perspective. Importance is assigned by where the lines meet, and the lines can be moved.</dd></div>
+      <div><dt>The two scripts</dt><dd>Headings are set in a Didone face, the letterform of Napoleonic France. The chapter words are in Urdu nastaliq, the script of the street banner: inheritance, trust, martyrdom, gathering.</dd></div>
+      <div><dt>The music</dt><dd>Generated by the code, not recorded. A low drone is always present; the brass and choir only swell when a figure is being made to look great. It goes muffled behind the guardians, thins to almost nothing at a death and returns for the heirs, and stops when you take the light away. If you felt the grandeur, the device worked on you too.</dd></div>
+      <div><dt>The looking glass</dt><dd>Each real artwork hides four details. You only find them by moving slowly over the surface, which is what the project taught us to do.</dd></div>
+      <div><dt>The banner maker</dt><dd>Anyone’s name, any borrowed greatness, one template. The result is convincing, and that is the uncomfortable part.</dd></div>
+      <div><dt>The last button</dt><dd>With the borrowed light gone, the figure is smaller, and for the first time you can see it clearly.</dd></div>
+    </dl>
+    <p class="colophon">Borrowed Greatness: From Napoleon's Throne to Pakistan's Billboards. Baqir Hassan and Momin Fahed Khan, HIST 218. The piece is comparative, not partisan; it describes visual devices and does not endorse or criticise any party.</p>
+    <p class="colophon credits">Artworks are in the public domain, reproduced from Wikimedia Commons. Photograph of the Augustus of Primaporta by Till Niermann, CC BY-SA 3.0. No images of living politicians are used.</p>
+  </div>
+</section>
+
+<div id="look" hidden role="dialog" aria-modal="true" aria-label="Look closer at the artwork">
+  <div class="look-art"><img src="" alt=""><div class="lens"></div></div>
+  <aside class="look-notes">
+    <button class="look-close" type="button">Close</button>
+    <p class="look-title"></p>
+    <p class="look-count"></p>
+    <ol></ol>
+  </aside>
+</div>
+
+<script type="module" src="main.js"></script>
+<script type="module" src="extras.js"></script>
+</body>
+</html>
